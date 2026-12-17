@@ -162,7 +162,10 @@ alan-krokisi { display: block; margin-top: 40px; }
 .ozon h2 { font-size: clamp(2.7rem, 6.2vw, 5rem); font-weight: 800; }
 .ozon p { margin-top: 18px; max-width: 48ch; font-size: 1.12rem; color: #e3fbf3; }
 .ozon svg { width: min(100%, 420px); margin: 0 auto; }
-.ozon .durum { display: inline-block; margin-top: 28px; padding: 12px 18px; border: 2px dashed rgba(255,255,255,.6); border-radius: 10px; font-weight: 700; color: #fff; font-size: 1rem; }
+.ozon .ozon-not, .ozon .ozon-hata { font-size: .95rem; max-width: 56ch; }
+.ozon .ozon-hata { font-weight: 700; }
+iframe[id^="_palamar"] { color-scheme: light dark; } /* cihaz koyu moddayken robotun arkasında siyah kare çıkmasın */
+.btn[aria-busy="true"] { opacity: .65; cursor: progress; }
 .salin { animation: salin 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
 @keyframes salin { 50% { transform: translateY(-10px); } }
 .goz { animation: goz 5s infinite; transform-box: fill-box; transform-origin: center; }

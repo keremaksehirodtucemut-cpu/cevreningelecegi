@@ -179,3 +179,42 @@ var BAYRAK_EN = '<svg viewBox="0 0 60 40" aria-hidden="true"><clipPath id="bk"><
     }
   });
 })();
+
+/* ── OZON (Palmate sohbet penceresi) ──
+   Ziyaretçi "Ozon'la konuş" düğmesine basmadan Palmate'ten hiçbir şey yüklenmez.
+   Kapatmak için index.html'deki data-ozon düğmesini silmek yeterli. */
+var OZON_KODU = '694ae6ac-bad8-433e-8086-735f76d1cf10';
+(function () {
+  var hazir = false, bekliyor = false, sure;
+
+  function ac() { window.palActions.setMinimize(false); window.palActions.setVisible(true); }
+  function bitir(dugme, hata) {
+    clearTimeout(sure);
+    bekliyor = false;
+    dugme.removeAttribute('aria-busy');
+    document.querySelector('.ozon-hata').hidden = !hata;
+  }
+
+  document.addEventListener('click', function (e) {
+    var dugme = e.target.closest('[data-ozon]');
+    if (!dugme || bekliyor) return;
+    if (hazir) { ac(); return; }
+    bekliyor = true;
+    dugme.setAttribute('aria-busy', 'true');
+    document.querySelector('.ozon-hata').hidden = true;
+    sure = setTimeout(function () { bitir(dugme, true); }, 20000);
+    if (window._pproject) return; // betik önceki denemede yüklendi, hazır olmasını bekliyoruz
+
+    window._pproject = [['_project_token', OZON_KODU], ['disable_lazy_load', true]];
+    window.addEventListener('palmate-chatbot', function (o) {
+      if (hazir || !o.detail || o.detail.event !== 'ready') return;
+      hazir = true;
+      bitir(dugme, false);
+      ac();
+    });
+    var betik = document.createElement('script');
+    betik.src = 'https://public.palmate.ai/iframe/popup.js';
+    betik.onerror = function () { betik.remove(); delete window._pproject; bitir(dugme, true); };
+    document.head.appendChild(betik);
+  });
+})();
