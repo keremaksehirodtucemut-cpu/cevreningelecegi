@@ -113,27 +113,39 @@
 <!-- 4. OZON -->
 <section class="bolum ozon koyu" id="ozon">
   <div class="kap ozon-ic">
-    <svg viewBox="0 0 420 370" role="img" aria-label="Ozon: üç oksijen atomundan oluşan, gülümseyen bot" data-en-aria-label="Ozon: a smiling bot made of three oxygen atoms">
+    <svg viewBox="0 0 420 420" role="img" aria-label="Ozon: mor gövdeli, yeşil gözlü, gülümseyen yuvarlak bot" data-en-aria-label="Ozon: a round, smiling purple bot with green eyes">
+      <defs>
+        <radialGradient id="oz-govde" cx=".36" cy=".24" r=".85"><stop offset="0" stop-color="#9a5cf5"/><stop offset=".42" stop-color="#6420c4"/><stop offset="1" stop-color="#2c0a6b"/></radialGradient>
+        <linearGradient id="oz-cam" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#2a1746"/><stop offset=".4" stop-color="#0d0718"/><stop offset="1" stop-color="#07040f"/></linearGradient>
+        <radialGradient id="oz-isik"><stop offset="0" stop-color="#7dff3c" stop-opacity=".32"/><stop offset="1" stop-color="#7dff3c" stop-opacity="0"/></radialGradient>
+        <radialGradient id="oz-golge"><stop offset="0" stop-color="#020b1c" stop-opacity=".55"/><stop offset="1" stop-color="#020b1c" stop-opacity="0"/></radialGradient>
+      </defs>
+      <ellipse cx="210" cy="398" rx="112" ry="18" fill="url(#oz-golge)"/>
       <g class="salin">
-        <path d="M148 190L115 237M272 190L305 237" stroke="#bff7e0" stroke-width="20" stroke-linecap="round"/>
-        <circle cx="82" cy="284" r="50" fill="none" stroke="#4ce39a" stroke-width="26"/>
-        <circle cx="338" cy="284" r="50" fill="none" stroke="#7fdcf5" stroke-width="26"/>
-        <path d="M210 42V18" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="210" cy="14" r="10" fill="#4ce39a"/>
-        <circle cx="210" cy="144" r="104" fill="#fff"/>
-        <rect x="132" y="92" width="156" height="104" rx="50" fill="#06184a"/>
-        <g fill="#7fdcf5"><ellipse class="goz" cx="178" cy="136" rx="11" ry="16"/><ellipse class="goz" cx="242" cy="136" rx="11" ry="16"/></g>
-        <path d="M190 168Q210 184 230 168" fill="none" stroke="#4ce39a" stroke-width="7" stroke-linecap="round"/>
+        <path d="M210 84V40" stroke="#4a149a" stroke-width="11" stroke-linecap="round"/>
+        <circle cx="210" cy="32" r="17" fill="url(#oz-govde)"/>
+        <ellipse cx="210" cy="84" rx="26" ry="10" fill="#4a149a"/>
+        <circle cx="210" cy="228" r="150" fill="url(#oz-govde)"/>
+        <rect x="102" y="134" width="216" height="186" rx="72" fill="#3a0f85"/>
+        <rect x="110" y="141" width="200" height="172" rx="65" fill="url(#oz-cam)"/>
+        <path d="M128 196Q134 158 176 154" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="7" stroke-linecap="round"/>
+        <ellipse cx="210" cy="226" rx="94" ry="72" fill="url(#oz-isik)"/>
+        <g fill="none" stroke="#8dff4a" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+          <path class="goz" d="M146 226V190L178 224V188"/>
+          <path class="goz" d="M242 226V190L274 224V188"/>
+          <path d="M162 262Q210 284 258 262"/>
+        </g>
       </g>
     </svg>
     <div>
       <h2 lang="tr">Ozonla tanış!</h2>
       <h2 lang="en">Meet Ozon!</h2>
-      <p lang="tr">Ozon bizim botumuz. Adaşı olan ozon gazı üç oksijen atomundan oluşur ve Dünya’yı güneşin zararlı ışınlarından korur.</p>
-      <p lang="en">Ozon is our bot. Its namesake, ozone gas, is made of three oxygen atoms and shields the Earth from the sun’s harmful rays.</p>
-      <p lang="tr">Yakında onunla bu siteden tanışabileceksiniz.</p>
-      <p lang="en">You will soon be able to meet it from this site.</p>
-      <!-- YER TUTUCU: Ozon'un bağlantısı gelince aşağıdaki iki <p class="durum"> satırını sil, yerine şunu koy:
-           <a class="btn" href="BAĞLANTI"><span lang="tr">Ozon’la konuş</span><span lang="en">Talk to Ozon</span></a> -->
+      <p lang="tr">Ozon, Ozonext’in Çevrenin Geleceği Zirvesi için tasarladığı botumuz. İlk zirvede kayıt, tarih, konum ve konuşmacılarla ilgili sorularda yardımcı oldu.</p>
+      <p lang="en">Ozon is our bot, designed by Ozonext for the Future of Environment Summit. At the first summit it helped with questions about registration, the date, the venue and the speakers.</p>
+      <p lang="tr">Adaşı olan ozon gazı ise Dünya’yı güneşin zararlı ışınlarından korur.</p>
+      <p lang="en">Its namesake, ozone gas, shields the Earth from the sun’s harmful rays.</p>
+      <!-- YER TUTUCU: Ozon geçen yılın sitesinde Palmate sohbet penceresiyle çalışıyordu. Bu siteye bağlanınca
+           aşağıdaki iki <p class="durum"> satırını sil, gizlilik ve çerez metinlerine de Palmate’i ekle. -->
       <p lang="tr" class="durum">Ozon yakında burada olacak</p>
       <p lang="en" class="durum">Ozon will be here soon</p>
     </div>
@@ -181,8 +193,8 @@
       </details>
       <details>
         <summary><span lang="tr">Ozon kim?</span><span lang="en">Who is Ozon?</span></summary>
-        <p lang="tr">Ozon, Çevrenin Geleceği’nin botu. Ona ulaşabileceğiniz bağlantıyı yakında bu siteye ekleyeceğiz.</p>
-        <p lang="en">Ozon is the Future of Environment bot. We will add the link to reach it here soon.</p>
+        <p lang="tr">Ozon, Ozonext’in Çevrenin Geleceği Zirvesi için tasarladığı sohbet botu. Yakında bu sitede de sorularınızı yanıtlayacak.</p>
+        <p lang="en">Ozon is the chatbot Ozonext designed for the Future of Environment Summit. It will soon answer your questions on this site too.</p>
       </details>
     </div>
   </div>
