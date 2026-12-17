@@ -232,6 +232,11 @@ alan-krokisi { display: block; margin-top: 40px; }
 .galeri li { grid-column: span 2; aspect-ratio: 3/4; }
 .galeri .yatay { grid-column: span 3; aspect-ratio: 3/2; }
 .galeri .boydan { grid-column: 1 / -1; aspect-ratio: 21/10; }
+.konusmacilar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 40px 20px; margin-top: 36px; }
+.konusmacilar img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 12px; background: var(--cizgi); }
+.konusmacilar h3 { margin-top: 14px; font-size: 1.15rem; }
+.konusmacilar .kurum { display: block; margin-top: 2px; color: var(--filiz); font-size: .95rem; line-height: 1.4; }
+.konusmacilar p { margin-top: 8px; color: var(--yazi-2); font-size: .95rem; line-height: 1.5; }
 .oturumlar li { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 32px; padding: 18px 0; border-top: 1px solid var(--cizgi); }
 .oturumlar b { font-weight: 600; font-size: 1.08rem; line-height: 1.4; }
 .oturumlar span { color: var(--yazi-2); }
@@ -288,6 +293,7 @@ alan-krokisi { display: block; margin-top: 40px; }
   .alt-ust { grid-template-columns: 1fr 1fr; }
   .fidan { right: 0; bottom: 0; height: auto; width: 47%; }
   .krokiler { grid-template-columns: minmax(0, 1fr); }
+  .konusmacilar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
   :root { --menu: 68px; }
@@ -316,6 +322,7 @@ alan-krokisi { display: block; margin-top: 40px; }
   .bilgi > div, .grup, .oturumlar li { grid-template-columns: minmax(0, 1fr); }
   .logolar li { width: calc(50% - 6px); }
   .logolar img { max-width: 100%; }
+  .konusmacilar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 14px; }
   .galeri { gap: 8px; }
   .galeri li { grid-column: span 3; }
   .galeri .yatay, .galeri .boydan { grid-column: 1 / -1; aspect-ratio: 3/2; }

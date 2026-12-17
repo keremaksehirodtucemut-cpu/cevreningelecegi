@@ -15,6 +15,7 @@ Dosyalara çift tıklayarak açarsan menü ve linkler çalışmaz.
 | Renkler | `style.css`, en üstteki `:root` bloğu |
 | Program | `program.html`, içinde örnek satır hazır |
 | Geçen yılın fotoğrafları | `birinci-zirve.html` ve `fotograflar/` klasörü |
+| Geçen yılın konuşmacıları | `birinci-zirve.html`, "KONUŞMACILAR" notu ve `fotograflar/konusmacilar/` klasörü |
 | Logo | `gorseller/logo-beyaz.png` (koyu zeminde kullanılan) |
 | Dil bayrakları | `script.js`, `BAYRAK_TR` ve `BAYRAK_EN` |
 
