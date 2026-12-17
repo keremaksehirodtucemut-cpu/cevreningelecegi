@@ -9,7 +9,7 @@ Dosyalara çift tıklayarak açarsan menü ve linkler çalışmaz.
 |---|---|
 | 2027 hedefleri | `index.html`, "2. HEDEFLER" yazan bölüm |
 | Sıkça sorulan sorular | `index.html`, "5. SIKÇA SORULAN SORULAR" bölümü |
-| Ozon'un bilgileri (Palmate hesabında 2027'ye güncellenince sitedeki uyarı cümlesi silinmeli) | `index.html`, "4. OZON" bölümündeki not |
+| Ozon'un sohbet penceresi (Palmate; önce bilgileri 2027'ye güncellenmeli) | `index.html`, "4. OZON" bölümündeki not |
 | Menü ve sayfa altı | `script.js` (bütün sayfalara yansır) |
 | Krokiler | `kroki.js` (bütün sayfalara yansır) |
 | Renkler | `style.css`, en üstteki `:root` bloğu |
