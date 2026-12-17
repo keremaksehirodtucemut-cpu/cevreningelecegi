@@ -29,6 +29,10 @@ var SOSYAL = [
   ['https://www.tiktok.com/@odtucemut', 'TikTok']
 ];
 
+/* Dil düğmelerindeki bayraklar */
+var BAYRAK_TR = '<svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#e30a17" d="M0 0h30v20H0z"/><circle cx="10" cy="10" r="5" fill="#fff"/><circle cx="11.25" cy="10" r="4" fill="#e30a17"/><path fill="#fff" d="M13.92 10.00L15.65 9.44L15.65 7.62L16.72 9.09L18.44 8.53L17.38 10.00L18.44 11.47L16.72 10.91L15.65 12.38L15.65 10.56Z"/></svg>';
+var BAYRAK_EN = '<svg viewBox="0 0 60 40" aria-hidden="true"><clipPath id="bk"><path d="M30 20h30v20zM30 20v20H0zM30 20H0V0zM30 20V0h30z"/></clipPath><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path clip-path="url(#bk)" stroke="#c8102e" stroke-width="5" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg>';
+
 (function () {
   /* ── DİL ──
      Seçim tarayıcının yerel belleğinde "dil" adıyla tutulur (çerez değil).
@@ -77,7 +81,7 @@ var SOSYAL = [
         '<a class="atla" href="#icerik">' + iki('İçeriğe geç', 'Skip to content') + '</a>' +
         '<header class="kap menu-ic">' +
           '<a class="logo" href="/" aria-label="Çevrenin Geleceği, ana sayfa" data-en-aria-label="Future of Environment, home">' +
-            '<img src="/gorseller/logo-renkli.png" alt="" width="200" height="78"></a>' +
+            '<img src="/gorseller/logo-beyaz.png" alt="" width="200" height="78"></a>' +
           '<ul class="gezinme" id="gezinme">' +
             '<li>' + bag(['/vizyon', 'Vizyon', 'Vision']) + '</li>' +
             '<li class="acilir"><button type="button" aria-expanded="false" class="' + (iceriyor(ZIRVE) ? 'secili' : '') + '">' +
@@ -90,7 +94,7 @@ var SOSYAL = [
             '<li>' + bag(['/ortak-olun', 'Ortak Olun', 'Partner with Us'], 'btn') + '</li>' +
           '</ul>' +
           '<div class="dil" role="group" aria-label="Dil seçimi" data-en-aria-label="Language">' +
-            '<button type="button" value="tr" aria-label="Türkçe">TR</button><button type="button" value="en" aria-label="English">EN</button></div>' +
+            '<button type="button" value="tr" aria-label="Türkçe" title="Türkçe">' + BAYRAK_TR + '</button><button type="button" value="en" aria-label="English" title="English">' + BAYRAK_EN + '</button></div>' +
           '<button type="button" class="menu-toggle" id="mobile-menu" aria-controls="gezinme" aria-expanded="false" aria-label="Menü" data-en-aria-label="Menu"><span></span></button>' +
         '</header>';
 
