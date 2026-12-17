@@ -29,6 +29,7 @@ body {
 }
 main { flex: 1; }
 img, svg { max-width: 100%; display: block; }
+img { height: auto; } /* HTML'deki width/height oranı korunsun, fotoğraf uzamasın */
 a { color: inherit; }
 ul, ol { list-style: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
@@ -118,6 +119,7 @@ html[lang="en"] .kapak h1 { font-size: clamp(2.8rem, 7.6vw, 6.7rem); }
 .kapak-bilgi div { display: flex; align-items: center; gap: 14px; }
 .kapak-bilgi strong { font-family: 'Outfit', sans-serif; font-size: 2.4rem; font-weight: 800; line-height: 1; color: var(--filiz); }
 .kapak-bilgi span { line-height: 1.4; }
+.kapak-bilgi .sertifika { margin-left: auto; } /* fidanın gövdesinin sağında kalsın */
 
 /* ── HEDEFLER ── */
 .ikili { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px 72px; align-items: start; }
@@ -149,6 +151,9 @@ alan-krokisi { display: block; margin-top: 40px; }
 .aciklama a, .aciklama span.duz { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; font-weight: 600; font-size: 1rem; text-underline-offset: 4px; }
 .aciklama a:hover { color: var(--filiz); }
 .aciklama i { width: 14px; height: 14px; border-radius: 4px; }
+/* Sayfa içindeki tek büyük fotoğraf: kırpılmaz, ekrana sığacak kadar geniştir */
+.foto { width: min(100%, 900px); margin-inline: auto; }
+.foto img { width: 100%; border-radius: 16px; }
 .not { margin-top: 18px; font-size: .98rem; color: var(--yazi-2); }
 
 /* ── OZON ── */
@@ -213,6 +218,8 @@ alan-krokisi { display: block; margin-top: 40px; }
 .logolar li { display: grid; place-items: center; width: 172px; height: 96px; padding: 12px; background: #fff; border-radius: 12px; }
 .logolar img { max-height: 70px; max-width: 144px; width: auto; height: auto; object-fit: contain; }
 .logolar li.koyu-kutu { background: #14123a; box-shadow: inset 0 0 0 1px var(--cizgi); }
+
+.logolar li.mor-kutu { background: #6033bd; }
 
 /* ── GALERİ ── */
 .sayilar { display: flex; flex-wrap: wrap; gap: 20px 64px; margin-top: 36px; }
@@ -281,6 +288,7 @@ alan-krokisi { display: block; margin-top: 40px; }
   .gezinme .btn { flex: 1; margin: 20px 0 0; min-height: 52px; }
   .alt-ust { grid-template-columns: 1fr 1fr; }
   .fidan { right: 0; bottom: 0; height: auto; width: 47%; }
+  .kapak-bilgi .sertifika { flex-basis: 100%; margin-left: 0; }
   .krokiler { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 760px) {
@@ -298,6 +306,7 @@ alan-krokisi { display: block; margin-top: 40px; }
   /* Telefonda fidan yazının altında, baştan sona görünür; alt kenarı yumuşakça kaybolur */
   .fidan { position: static; width: min(100%, 340px); height: auto; margin: 4px auto 0; -webkit-mask-image: linear-gradient(#000 88%, transparent); mask-image: linear-gradient(#000 88%, transparent); }
   .kapak-bilgi { flex-direction: column; }
+  .kapak-bilgi .sertifika { flex-basis: auto; }
   .kapak-bilgi strong { font-size: 2.1rem; }
   .ikili, .ozon-ic, .yollar { grid-template-columns: minmax(0, 1fr); }
   .ikili > .sabit { position: static; }
