@@ -9,8 +9,6 @@ var ZIRVE = [
   ['/program', 'Program', 'Programme'],
   ['/fuaye-alani', 'Fuaye Alanı', 'Foyer Area'],
   ['/startup-alani', 'Startup Alanı', 'Startup Area'],
-  ['/enerji-alani', 'Enerji Alanı', 'Energy Area'],
-  ['/surdurulebilirlik-alani', 'Sürdürülebilirlik Alanı', 'Sustainability Area'],
   ['/birinci-zirve', '1. Çevrenin Geleceği Zirvesi', '1st Future of Environment Summit']
 ];
 var IS_BIRLIKLERI = [
