@@ -12,9 +12,9 @@
   var FUAYELER = {
     buyuk: {
       ad: ['Büyük Fuaye', 'Main Foyer'], alan: 550, en: 1380, boy: 1421,
-      anlatim: ['Büyük fuayenin üstten görünümü: önde ana giriş, sağ ortada Kemal Kurdaş Ana Salonu kapıları, sol ortada küçük fuayeye geçiş, iki duvar boyunca ve ortada stantlar', 'View of the main foyer from above: the main entrance in front, the Kemal Kurdaş Main Hall doors in the middle of the right wall, the way to the small foyer in the middle of the left wall, stands along both walls and in the centre'],
-      noktalar: [[1, 50.0, 81.6], [2, 81.7, 29.3], [3, 18.3, 29.3], [4, 17.3, 56.3], [4, 82.7, 56.3], [5, 50.0, 47.6], [5, 50.0, 16.3]],
-      liste: [['Ana giriş', 'Main entrance'], ['Kemal Kurdaş Ana Salonu girişi', 'Kemal Kurdaş Main Hall entrance'], ['Küçük fuayeye geçiş', 'Way to the small foyer'], ['Duvar boyunca kurumsal stantlar', 'Corporate stands along the walls'], ['Orta alan stantları', 'Central stands']]
+      anlatim: ['Büyük fuayenin üstten görünümü: önde ana giriş, karşı uçta arka giriş, sağ ortada Kemal Kurdaş Ana Salonu kapıları, sol ortada küçük fuayeye geçiş, iki duvar boyunca ve ortada stantlar', 'View of the main foyer from above: the main entrance in front, the rear entrance at the far end, the Kemal Kurdaş Main Hall doors in the middle of the right wall, the way to the small foyer in the middle of the left wall, stands along both walls and in the centre'],
+      noktalar: [[1, 50, 81.6], [2, 50, 1.2], [3, 81.7, 29.3], [4, 18.3, 29.3], [5, 17.3, 56.3], [5, 82.7, 56.3], [6, 50, 47.6], [6, 50, 16.3]],
+      liste: [['Ana giriş', 'Main entrance'], ['Arka giriş', 'Rear entrance'], ['Kemal Kurdaş Ana Salonu girişi', 'Kemal Kurdaş Main Hall entrance'], ['Küçük fuayeye geçiş', 'Way to the small foyer'], ['Duvar boyunca kurumsal stantlar', 'Corporate stands along the walls'], ['Orta alan stantları', 'Central stands']]
     },
     kucuk: {
       ad: ['Küçük Fuaye: Startup Zone', 'Small Foyer: Startup Zone'], alan: 100, en: 1602, boy: 1300,
