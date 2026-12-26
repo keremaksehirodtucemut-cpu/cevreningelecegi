@@ -130,16 +130,14 @@ html[lang="en"] .kapak h1 { font-size: clamp(2.8rem, 7.6vw, 6.7rem); }
 
 /* ── FUAYE KARTLARI ── */
 alan-krokisi { display: block; margin-top: 40px; }
-.krokiler { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.krokiler.tek { grid-template-columns: minmax(0, 640px); justify-content: center; }
+/* Biri dikey, biri yatay görsel: bu oranla ikisi de kırpılmadan aynı yükseklikte durur */
+.krokiler { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 16fr); gap: 24px; }
+.krokiler.tek { grid-template-columns: minmax(0, 860px); justify-content: center; }
 .krokiler figure { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--cizgi); border-radius: 18px; background: linear-gradient(165deg, #0d2f69, #071a40); }
 .krokiler figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 22px 26px 20px; }
 .krokiler figcaption h3 { font-size: 1.5rem; }
 .krokiler figcaption p { color: var(--filiz); font-weight: 600; }
 .krokiler img { width: 100%; }
-.aciklama { display: grid; gap: 8px; padding: 22px 26px 26px; }
-.aciklama li { position: relative; padding-left: 22px; line-height: 1.45; }
-.aciklama li::before { content: ''; position: absolute; left: 0; top: .5em; width: 9px; height: 9px; border-radius: 50%; background: var(--filiz); }
 /* Sayfa içindeki tek büyük fotoğraf: kırpılmaz, ekrana sığacak kadar geniştir */
 .foto { width: min(100%, 900px); margin-inline: auto; }
 .foto img { width: 100%; border-radius: 16px; }
@@ -283,6 +281,8 @@ alan-krokisi { display: block; margin-top: 40px; }
   .alt-ust { grid-template-columns: 1fr 1fr; }
   .fidan { right: 0; bottom: 0; height: auto; width: 47%; }
   .konusmacilar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .krokiler figcaption { padding: 18px 16px; }
+  .krokiler figcaption h3 { font-size: 1.25rem; }
 }
 @media (max-width: 760px) {
   :root { --menu: 68px; }
@@ -304,7 +304,6 @@ alan-krokisi { display: block; margin-top: 40px; }
   .ikili > .sabit { position: static; }
   .krokiler, .krokiler.tek { grid-template-columns: minmax(0, 1fr); }
   .krokiler figcaption { padding: 18px 18px 14px; }
-  .aciklama { padding: 18px; }
   .ozon-ic svg { width: 260px; }
   .yollar a { min-height: 170px; }
   .bilgi > div, .grup, .oturumlar li { grid-template-columns: minmax(0, 1fr); }
