@@ -26,6 +26,21 @@ Birini değiştirince diğerini de değiştir.
 Sayfalarda "YER TUTUCU" diye aratırsan henüz bilgi bekleyen yerleri bulursun.
 Adresin sonuna `?lang=en` eklersen sayfa İngilizce açılır (yabancı kurumlara link atarken işe yarar).
 
-## Yayına alırken
-- Linkler uzantısız (`/vizyon`). GitHub Pages bunu kendisi çözer. Vercel'de "Clean URLs" ayarı açılmalı.
+## Yayınlamak
+Site GitHub Pages ile yayınlanır, odtucemut.com ile aynı düzen. Değişiklikten sonra terminalde bu klasörde `git push` yaz, bir iki dakika içinde siteye yansır.
+
+- `CNAME` dosyasını silme, silinirse alan adı çalışmaz.
+- `.nojekyll` boş bir dosyadır, GitHub'ın dosyaları olduğu gibi yayınlamasını sağlar. O da kalsın.
+- Depo herkese açık. Yayınlanmasını istemediğin notu veya dosyayı bu klasöre koyma.
+
+### Alan adı ayarları (GoDaddy, bir kez yapılır)
+| Tür | Ad | Değer |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | keremaksehirodtucemut-cpu.github.io |
+
+## Aklında olsun
 - Siteye form, analiz aracı veya çerez kullanan bir şey eklenirse üç yasal sayfa da güncellenmeli.
