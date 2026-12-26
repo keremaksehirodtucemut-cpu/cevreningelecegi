@@ -11,8 +11,8 @@ Dosyalara çift tıklayarak açarsan menü ve linkler çalışmaz.
 | Sıkça sorulan sorular | `index.html`, "5. SIKÇA SORULAN SORULAR" bölümü |
 | Ozon'un sohbet penceresi (Palmate; önce bilgileri 2027'ye güncellenmeli) | `index.html`, "4. OZON" bölümündeki not |
 | Menü ve sayfa altı | `script.js` (bütün sayfalara yansır) |
-| Fuaye krokilerinin numaraları ve açıklamaları | `kroki.js` (bütün sayfalara yansır) |
-| Fuaye krokilerinin görüntüsü (stant sayısı, renk, yerleşim) | `kroki-kaynak/` klasörü, içindeki `BENIOKU.md` |
+| Fuaye kartlarının yazıları | `kroki.js` (bütün sayfalara yansır) |
+| Fuaye görselleri | `gorseller/fuaye-buyuk.webp` ve `gorseller/fuaye-kucuk.webp` |
 | Renkler | `style.css`, en üstteki `:root` bloğu |
 | Program | `program.html`, içinde örnek satır hazır |
 | Geçen yılın fotoğrafları | `birinci-zirve.html` ve `fotograflar/` klasörü |

@@ -128,21 +128,18 @@ html[lang="en"] .kapak h1 { font-size: clamp(2.8rem, 7.6vw, 6.7rem); }
 .satirlar h3 { font-size: 1.5rem; color: var(--gok); }
 .satirlar p { margin-top: 8px; color: var(--yazi-2); }
 
-/* ── KROKİ ── */
+/* ── FUAYE KARTLARI ── */
 alan-krokisi { display: block; margin-top: 40px; }
 .krokiler { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.krokiler.tek { grid-template-columns: minmax(0, 860px); justify-content: center; }
+.krokiler.tek { grid-template-columns: minmax(0, 640px); justify-content: center; }
 .krokiler figure { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--cizgi); border-radius: 18px; background: linear-gradient(165deg, #0d2f69, #071a40); }
-.krokiler figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 24px 26px 18px; }
+.krokiler figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 22px 26px 20px; }
 .krokiler figcaption h3 { font-size: 1.5rem; }
 .krokiler figcaption p { color: var(--filiz); font-weight: 600; }
-.kroki { position: relative; margin: auto 18px; }
-.kroki img { width: 100%; height: 100%; }
-.kroki i, .aciklama li::before { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--filiz); color: var(--gece); font: 700 .95rem/1 'Outfit', sans-serif; }
-.kroki i { position: absolute; transform: translate(-50%, -50%); box-shadow: 0 0 0 3px rgba(6,18,48,.75); }
-.aciklama { display: grid; gap: 10px; padding: 22px 26px 26px; counter-reset: no; }
-.aciklama li { display: flex; align-items: center; gap: 12px; line-height: 1.35; counter-increment: no; }
-.aciklama li::before { content: counter(no); flex: none; }
+.krokiler img { width: 100%; }
+.aciklama { display: grid; gap: 8px; padding: 22px 26px 26px; }
+.aciklama li { position: relative; padding-left: 22px; line-height: 1.45; }
+.aciklama li::before { content: ''; position: absolute; left: 0; top: .5em; width: 9px; height: 9px; border-radius: 50%; background: var(--filiz); }
 /* Sayfa içindeki tek büyük fotoğraf: kırpılmaz, ekrana sığacak kadar geniştir */
 .foto { width: min(100%, 900px); margin-inline: auto; }
 .foto img { width: 100%; border-radius: 16px; }
@@ -285,7 +282,6 @@ alan-krokisi { display: block; margin-top: 40px; }
   .gezinme .btn { flex: 1; margin: 20px 0 0; min-height: 52px; }
   .alt-ust { grid-template-columns: 1fr 1fr; }
   .fidan { right: 0; bottom: 0; height: auto; width: 47%; }
-  .krokiler { grid-template-columns: minmax(0, 1fr); }
   .konusmacilar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
@@ -306,9 +302,8 @@ alan-krokisi { display: block; margin-top: 40px; }
   .kapak-bilgi strong { font-size: 2.1rem; }
   .ikili, .ozon-ic, .yollar { grid-template-columns: minmax(0, 1fr); }
   .ikili > .sabit { position: static; }
+  .krokiler, .krokiler.tek { grid-template-columns: minmax(0, 1fr); }
   .krokiler figcaption { padding: 18px 18px 14px; }
-  .kroki { margin: auto 8px; }
-  .kroki i { width: 24px; height: 24px; font-size: .85rem; }
   .aciklama { padding: 18px; }
   .ozon-ic svg { width: 260px; }
   .yollar a { min-height: 170px; }
